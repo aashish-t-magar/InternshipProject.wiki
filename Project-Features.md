@@ -1,4 +1,3 @@
-# Project Features: 
 
 1. Admin Dashboard 
 > Login 
