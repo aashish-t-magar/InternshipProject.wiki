@@ -1,5 +1,6 @@
 
 1. Admin Dashboard 
+* Setup Dashboard template
 * Login 
 * Forgot Password
 * Category -> sub category ( CRUD )
