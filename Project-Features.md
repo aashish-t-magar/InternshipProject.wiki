@@ -1,9 +1,9 @@
 
 1. Admin Dashboard 
-* Setup Dashboard template
-* Login 
-* Forgot Password
-* Category -> sub category ( CRUD )
+* Setup Dashboard template. ( complete )
+* Login ( complete )
+* Forgot Password ( complete )
+* Category -> sub category ( CRUD ) ( complete )
 * product ( With multiple category ) CRUD
 
 2. User Interaction Part
